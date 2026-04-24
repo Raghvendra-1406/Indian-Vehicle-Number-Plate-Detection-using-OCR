@@ -1,0 +1,37 @@
+# Python cache and virtual env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Training artifacts and generated data
+data/
+dataset/
+synthetic_data/
+generated_data/
+runs/
+checkpoints/
+logs/
+outputs/
+local_artifacts/
+
+# Output files (do not upload)
+*.pdf
+*.docx
+
+# Archive files
+*.zip
+*.rar
+*.7z
+
+# Local packaged project files
+OCR Project.zip
+Outputs.pdf
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
